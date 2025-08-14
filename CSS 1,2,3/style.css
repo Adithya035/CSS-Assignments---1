@@ -1,0 +1,103 @@
+body {
+
+    font-family: "Gabarito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.business_development {
+
+    width: 40%;
+    margin: 100px auto;
+    height: 40%;
+    padding: 100px;
+    border-radius: 10px;
+    background-color: #1DE592;
+}
+
+h1 {
+
+    font-size: 40px;
+}
+
+p {
+
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.btn {
+
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+    width: 50%;
+    font-weight: 400;
+    font-size: 20px;
+    margin-top: 20px;
+
+}
+
+.profile {
+
+    border: 1px solid lightgray;
+    width: 40%;
+    padding: 60px;
+    border-radius: 14px;
+    margin: 30px auto;
+}
+
+.pictures {
+
+    display: flex;
+    gap: 100px;
+    padding: 30px;
+}
+
+.dhoni,
+.panda {
+
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid black;
+}
+
+hr {
+
+    width: 100%;
+    border: 1px solid gray;
+}
+
+.subscribe {
+
+    width: 50%;
+    border: 1px solid lightblue;
+    margin: 100px auto;
+    border-radius: 17px;
+    padding: 20px;
+}
+
+.beach {
+
+    height: 220px;
+    width: 100%;
+    border-radius: 17px;
+}
+
+.subscribe__container {
+
+    display: flex;
+    gap: 7px;
+    padding: 20px;
+}
+
+.btn1 {
+
+    padding: 10px;
+    background: transparent;
+    border: 1px solid lightgray;
+    color: blue;
+}
